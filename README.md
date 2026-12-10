@@ -53,5 +53,6 @@ Never commit `.env` files, real credentials, payment secrets, or database dumps.
 
 The application has been tested locally with Docker and MySQL. Public deployment and production configuration are separate steps.
 
-
+### References :
+This project was developed with the help of the following resouce:
 [GitHub Profile](https://github.com/Medhasreekonka)
